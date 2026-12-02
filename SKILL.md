@@ -1,114 +1,90 @@
 ---
 name: guided-doc-writing
-description: Write or revise learner-facing documents, Markdown pages, policies, guides, and explanatory materials so readers can grasp the main points in seconds. Use when drafting course docs, student-facing notices, instructions, overviews, or any prose that needs clear visual hierarchy, concrete examples, explicit reasons, and selective emphasis.
+description: Use when drafting or revising learner-facing documents, guides, policies, or instructions where clear structure, concrete examples, and readable emphasis matter.
 ---
 
 # Guided doc writing
 
-Use this skill when the document itself must teach the reader
-quickly, without relying on a separate chat explanation.
+Use this skill when the document should communicate clearly without relying on
+a separate chat explanation.
 
-The canonical source of this skill is the GitHub repository
-`metyatech/skill-guided-doc-writing`. To update this skill, edit
-that repository and re-install. The agent MUST NOT treat installed
-copies in agent skill directories as the primary place to edit.
+## Goal
 
-## Core outcome
+Aim to help the reader identify:
 
-The agent MUST design the page so the reader can tell at a glance:
+- The main point.
+- What they should do or remember.
+- Why it matters, when the reason is not already clear.
+- Examples or boundaries needed to apply the guidance correctly.
 
-1. What matters most.
-2. What they should do or remember.
-3. Why that point exists.
-4. Which examples define acceptable and unacceptable behavior.
+## Workflow
 
-## Default workflow
+### 1. Understand the reader and purpose
 
-### 1. Define the scan-first takeaway
+Identify the intended reader, the document's purpose, and the action or
+understanding it should support. For substantial documents, decide the main
+takeaway and reader action before drafting. Short or straightforward documents
+do not need a separate planning step.
 
-The agent MUST state the page's core message in one sentence
-before drafting:
+### 2. Structure for the content
 
-- The main conclusion.
-- The reader action.
-- The misunderstanding to prevent.
+- Put the most important information before supporting detail.
+- Use headings at the levels the document needs; keep sections focused.
+- Use bullets for naturally list-shaped content such as steps, rules, choices,
+  and checks.
+- Break up dense paragraphs when doing so improves readability.
+- Put exceptions and edge cases near the rule they qualify.
 
-The agent MUST place that takeaway near the top. A reader who only
-scans for 3 seconds MUST still catch the page's main point.
+Do not force a fixed heading structure, paragraph length, or page layout when
+the content does not need it.
 
-### 2. Build visible hierarchy
+### 3. Explain guidance where it helps
 
-The agent MUST use headings intentionally:
+When readers may misunderstand a rule, need to change behavior, or reasonably
+ask why it matters, include the relevant combination of:
 
-- Use H1 through H3 as needed.
-- Keep one section to one theme.
-- Order content as important first, supporting detail later.
-- Use bullets whenever the content is naturally list-shaped.
-- Split dense paragraphs aggressively.
+- The rule or expected action.
+- A concrete example or boundary case.
+- The reason, consequence, or responsibility behind it.
 
-If a paragraph grows past 2-3 lines, the agent MUST break it.
+Use OK/NG examples when the distinction is useful. Simple, familiar, or
+self-explanatory instructions do not need an example and rationale added
+automatically. Do not repeat explanations the reader already has.
 
-### 3. Turn abstract rules into felt understanding
+### 4. Use emphasis selectively
 
-Whenever the page asks the reader to change behavior, the agent
-MUST include all three:
+- Use bold for important conclusions, key terms, rules, and actions.
+- Use italics for nuance or caution when useful.
+- Use underline sparingly, only when the format supports it and it clarifies a
+  likely misunderstanding or important caution.
+- Keep supporting explanation plain so important information remains distinct.
 
-- The abstract rule.
-- A concrete example.
-- The reason.
+Do not require emphasis in every section or paragraph, or target a fixed number
+of emphasized phrases. Emphasis should reflect the content, not a quota.
 
-The agent MUST NOT stop at "do this" or "do not do this" when the
-likely reader reaction is "why?"
+### 5. Use callouts only when useful
 
-If the renderer supports callouts or admonitions, the agent SHOULD
-use titled callouts to separate reader jobs such as:
+If the format supports callouts, use them when they separate different reader
+tasks or make important information easier to find. Possible roles include a
+takeaway, acceptable example, unacceptable example, reason, or final check.
+Choose labels that fit the document language and format. Do not add decorative
+or repetitive boxes.
 
-- `Conclusion First`
-- `OK Example`
-- `NG Example`
-- `Why?`
-- `Checkpoint`
+### 6. Review from the reader's perspective
 
-The agent MUST use only the titles that help the page. The agent
-MUST NOT add boxes that repeat the heading without adding meaning.
+Before finishing, check that:
 
-### 4. Apply selective emphasis
+- The main point and required actions are easy to find.
+- Headings and sections reflect the document's actual structure.
+- Examples and reasons are included where they prevent likely confusion.
+- Paragraphs and lists are readable in the target format.
+- Emphasis and callouts clarify rather than compete with the content.
+- Unnecessary repetition and detail have been removed.
 
-The agent MUST use emphasis as a second hierarchy layer, not
-decoration:
-
-- Each section SHOULD have at least one emphasized focal point.
-- Each paragraph SHOULD have 1-2 emphasized phrases in most cases.
-- Use bold for conclusions, keywords, rules, and required actions.
-- Use italics for nuance, caution, or secondary importance.
-- Use underline only for likely misunderstandings or high-risk
-  cautions when the format supports it.
-
-If the format does not support underline well, the agent MUST
-replace it with a warning sentence or a warning-style callout.
-
-### 5. Preserve contrast
-
-The agent MUST NOT emphasize everything:
-
-- Leave supporting explanation plain.
-- The agent MUST NOT bold whole sentences unless the entire
-  sentence is the key takeaway.
-- If everything looks loud, the hierarchy has failed.
-
-### 6. Run the final scan test
-
-Before finishing, the agent MUST verify:
-
-1. The reader can understand the page by reading headings and
-   bold text only.
-2. Each section has a visible focal point.
-3. Every important abstract point has enough example or reason
-   support.
-4. No paragraphs are still dense enough to slow scanning.
-5. Emphasis is selective rather than saturated.
+For documents intended to be scanned, a headings-and-emphasis skim can help
+identify missing structure. Treat it as a review aid, not a pass/fail rule.
 
 ## Reference
 
-For a compact checklist, callout patterns, and rewrite examples,
-read `references/visual-hierarchy-and-emphasis.md`.
+Read `references/visual-hierarchy-and-emphasis.md` when detailed examples or
+callout patterns would help.

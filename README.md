@@ -1,21 +1,24 @@
 # skill-guided-doc-writing
 
-Agent skill for writing learner-facing and policy-style documents that are easy to scan, concrete enough to feel real, and persuasive enough to reduce "why do I have to do this?" friction.
+Agent skill for writing learner-facing and policy-style documents that are
+clear, concrete, and easy to navigate.
 
 It focuses on:
 
-- visible information hierarchy
-- selective emphasis instead of bolding everything
-- pairing rules with examples and reasons
-- turning abstract guidance into concrete, felt understanding
-- making the main point obvious within a few seconds
+- organizing information around the reader's purpose
+- making important actions and conclusions easy to find
+- using examples and reasons when they prevent likely confusion
+- applying emphasis and callouts only when they help
+- removing unnecessary detail and repetition
 
 ## Canonical source
 
-The **canonical source of truth** for this skill is the GitHub repository `metyatech/skill-guided-doc-writing`.
+The **canonical source of truth** for this skill is the GitHub repository
+`metyatech/skill-guided-doc-writing`.
 
-If you want to change this skill, **edit this repository**, then reinstall or sync it.
-Do **not** treat installed copies under agent skill directories as the primary place to edit.
+If you want to change this skill, **edit this repository**, then reinstall or
+sync it. Do **not** treat installed copies under agent skill directories as
+the primary place to edit.
 
 ## Installation
 
@@ -43,22 +46,22 @@ $guided-doc-writing
 
 Use this skill when:
 
-- drafting course docs, student-facing notices, or internal guides
-- rewriting a page that feels like a wall of text
-- adding examples and reasons to rules that feel arbitrary
-- improving visual hierarchy in Markdown or MDX documents
-- making a policy or instruction page understandable without extra explanation
-- checking whether headings and bold text alone communicate the main point
+- drafting course documents, student notices, or internal guides
+- revising a page that is difficult to scan or understand
+- adding examples or reasons to guidance that readers may misapply
+- improving structure in Markdown or MDX documents
+- making a policy or instruction page understandable without extra chat
+  explanation
 
 ## Core checks
 
-Before marking a document complete, check:
+Before marking a document complete, consider:
 
-- [ ] The reader can identify the main conclusion quickly
-- [ ] Each section has a visible focal point
-- [ ] Important rules are supported by examples and reasons
-- [ ] Long paragraphs were split into shorter chunks or bullets
-- [ ] Emphasis is selective rather than saturated
+- [ ] The main point and reader actions are easy to find
+- [ ] Headings and sections fit the content
+- [ ] Examples and reasons are present where they prevent confusion
+- [ ] Paragraphs and lists are readable in the target format
+- [ ] Emphasis and callouts clarify rather than distract
 
 ## License
 

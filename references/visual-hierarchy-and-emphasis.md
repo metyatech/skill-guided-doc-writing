@@ -1,74 +1,79 @@
 # Visual hierarchy and emphasis
 
-Use this reference when you need a tighter checklist than the main skill body.
+Use this reference when detailed examples or a focused review checklist would
+help improve a document.
 
-## Reader tests
+## Reader checks
 
-### 3-second scan test
+### Quick scan
 
-The reader should be able to identify:
+Can the reader locate the main conclusion, key action or rule, and important
+caveats from the title, headings, and emphasized text?
 
-- the main conclusion
-- the key action or rule
-- the dangerous misunderstanding
+### Headings and emphasis skim
 
-from the title area, headings, callout titles, and emphasized text.
-
-### Bold-only skim test
-
-If someone reads only the bold text, they should still understand the page's outline and conclusion. If the bold text feels random or incomplete, revise the emphasis.
+Reading headings and emphasized text should give a useful outline of the
+document. It should not replace reading the supporting explanation.
 
 ## Structure checklist
 
-- Start with the most important point, not the history of the topic.
-- Keep one section to one reader question or one decision.
-- Split long paragraphs before they become walls of text.
+- Start with the most important point rather than background history, unless
+  the reader needs that context first.
+- Keep each section focused on a reader question, topic, or decision.
+- Break up dense passages when it makes the content easier to follow.
 - Prefer bullets for lists, rules, steps, comparisons, and checks.
-- Place exceptions and edge cases after the main rule, not before it.
+- Place exceptions near the rules they qualify.
 
 ## Emphasis checklist
 
-- Add at least one visible focal point per section.
-- Add 1-2 emphasized phrases in most paragraphs.
+- Emphasize information when it helps the reader identify its importance.
 - Use bold for conclusions, key terms, rules, and calls to action.
 - Use italics for nuance or soft caution.
-- Use underline sparingly for likely mistakes or risky misunderstandings when the format supports it.
-- Keep supporting sentences mostly plain so the important text stands out.
+- Use underline sparingly for likely mistakes or risky misunderstandings when
+  the format supports it.
+- Keep supporting sentences mostly plain.
+- Do not target a fixed number of emphasized phrases or require emphasis in
+  every section.
 
-## When to pair rule, example, and reason
+## When to pair a rule, example, and reason
 
-Use the full trio when the page asks the reader to behave differently.
+Use the full combination when readers need to change behavior, may misapply a
+rule, or are likely to ask why it matters.
 
 Examples:
 
-- A class rule: state the rule, show an acceptable example, show an unacceptable example, explain why the rule exists.
-- A process guide: state the step, show what correct execution looks like, explain what goes wrong otherwise.
-- A policy page: state the requirement, show the boundary case, explain the risk or responsibility behind it.
+- A class rule: state the requirement, show an acceptable or unacceptable
+  example when the boundary may be unclear, and explain the reason.
+- A process guide: state the step and show correct execution when it is not
+  self-explanatory; explain what the step prevents when useful.
+- A policy page: state the requirement and explain its risk or responsibility
+  when the reader needs that context.
 
-If the page only states rules, readers may comply mechanically or resist them. If the page adds examples but no reason, readers may memorize patterns without understanding the principle. Use all three when durable understanding matters.
+Simple or familiar instructions do not need examples and explanations added
+automatically. Add only what helps the reader apply the guidance correctly.
 
 ## Callout patterns
 
-If the renderer supports callouts, use them to separate different reader jobs.
+If the renderer supports callouts, use them when they separate distinct kinds
+of information or help the reader find an important point.
 
-- `Conclusion First`: Put the takeaway the reader must remember.
-- `OK Example`: Show acceptable behavior, output, wording, or structure.
-- `NG Example`: Show the failure mode to avoid.
-- `Why?`: Explain the reason in plain language.
-- `Checkpoint`: Give a final quick self-check.
+- A takeaway or conclusion.
+- An acceptable example.
+- An unacceptable example.
+- A reason or explanation.
+- A final checkpoint.
 
-Localized equivalents are fine when the document language is not English.
-
-Do not add callouts just to decorate the page. A callout should either accelerate scanning or isolate a different kind of content.
+Localized labels are appropriate when the document language is not English.
+Do not add callouts for decoration or repeat a heading without adding a useful
+distinction.
 
 ## Anti-patterns
 
-- A section with no emphasis at all.
-- A paragraph where every phrase is emphasized.
-- Three or more dense paragraphs in a row without bullets or subheadings.
-- Rules with no example when the reader is likely to misapply them.
-- Examples with no reason when the reader is likely to ask "why does this matter?"
-- Decorative callouts that repeat the heading without adding a new job for the reader.
+- Dense passages that make the main point hard to find.
+- Rules that are likely to be misapplied but have no clarifying example.
+- Examples that omit an important reason when readers need to understand it.
+- Emphasis applied so broadly that nothing stands out.
+- Decorative callouts or repeated explanations.
 
 ## Rewrite pattern
 
@@ -80,10 +85,10 @@ Use generative AI appropriately. Check your work before you submit it. Be carefu
 
 Why it is weak:
 
-- No clear priority
-- No example
-- No reason
-- No visible focal point
+- No clear priority.
+- No concrete action or check.
+- No explanation of an important responsibility.
+- No visible reading path.
 
 ### Stronger
 
@@ -118,7 +123,7 @@ Why it is weak:
 
 Why it is stronger:
 
-- The takeaway appears immediately.
-- The reader can act on concrete checks.
-- The rule is anchored by both examples and a reason.
-- Emphasis creates a visible reading path.
+- The takeaway and reader responsibility are easy to find.
+- The reader has concrete checks to apply.
+- The examples clarify acceptable and unacceptable behavior.
+- Emphasis creates a reading path without setting quotas.
